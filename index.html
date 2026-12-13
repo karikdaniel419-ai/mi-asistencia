@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Asistencia</title>
+  <link rel="manifest" href="manifest.json">
   <style>
     body, html { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; }
     iframe { border: none; width: 100%; height: 100%; }
@@ -11,5 +12,11 @@
 </head>
 <body>
   <iframe src="https://script.google.com/macros/s/AKfycbzWF3QohMmQkAx3749f8Z9yP0GzyITV1Ba0H7B-_hcqM9NM9WxrIKWSL1Y0K4xV1OJQ/exec"></iframe>
+  
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
 </body>
 </html>
