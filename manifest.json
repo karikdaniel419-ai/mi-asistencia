@@ -1,0 +1,15 @@
+{
+  "name": "Registro de Asistencia",
+  "short_name": "Asistencia",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "icons": [
+    {
+      "src": "https://drive.google.com/uc?export=view&id=1Nk7w16MGaoFqY3zCh65IHPsi5PB5nLhr",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
